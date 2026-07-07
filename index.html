@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KelompokTerpadu | Platform Belajar Masa Depan</title>
+    <style>
+        /* Reset & Base Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            color: #333;
+            line-height: 1.6;
+            background-color: #f9f9f9;
+        }
+
+        /* Header & Navigation */
+        header {
+            background-color: #2c3e50;
+            padding: 20px 0;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .navbar {
+            width: 85%;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo h1 {
+            color: #fff;
+            font-size: 24px;
+        }
+
+        .logo span {
+            color: #3498db;
+        }
+
+        .nav-links {
+            list-style: none;
+            display: flex;
+        }
+
+        .nav-links li {
+            margin-left: 20px;
+        }
+
+        .nav-links a {
+            color: #fff;
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: #3498db;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(rgba(44, 62, 80, 0.8), rgba(44, 62, 80, 0.8)), url('https://images.unsplash.com/photo-1523050854058-8df90110c9f1?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80') no-repeat center center/cover;
+            height: 70vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: #fff;
+            padding: 0 20px;
+        }
+
+        .hero-content h2 {
+            font-size: 42px;
+            margin-bottom: 20px;
+        }
+
+        .hero-content p {
+            font-size: 18px;
+            margin-bottom: 30px;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .btn {
+            display: inline-block;
+            background-color: #3498db;
+            color: #fff;
+            padding: 12px 30px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            transition: background 0.3s;
+        }
+
+        .btn:hover {
+            background-color: #2980b9;
+        }
+
+        /* Features Section */
+        .services {
+            width: 85%;
+            margin: 60px auto;
+            text-align: center;
+        }
+
+        .services h2 {
+            margin-bottom: 40px;
+            position: relative;
+            font-size: 32px;
+        }
+
+        .services h2::after {
+            content: '';
+            display: block;
+            width: 50px;
+            height: 3px;
+            background-color: #3498db;
+            margin: 10px auto 0;
+        }
+
+        .card-container {
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .card {
+            flex: 1;
+            min-width: 250px;
+            background-color: #fff;
+            padding: 30px 20px;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .card icon {
+            font-size: 40px;
+            color: #3498db;
+            display: block;
+            margin-bottom: 15px;
+        }
+
+        .card h3 {
+            margin-bottom: 15px;
+        }
+
+        /* About Section */
+        .about {
+            background-color: #eceff1;
+            padding: 60px 0;
+        }
+
+        .about-container {
+            width: 85%;
+            margin: 0 auto;
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 40px;
+        }
+
+        .about-text {
+            flex: 1;
+            min-width: 300px;
+        }
+
+        .about-text h2 {
+            font-size: 32px;
+            margin-bottom: 20px;
+        }
+
+        .about-image {
+            flex: 1;
+            min-width: 300px;
+        }
+
+        .about-image img {
+            width: 100%;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+
+        /* Footer */
+        footer {
+            background-color: #2c3e50;
+            color: #fff;
+            text-align: center;
+            padding: 20px 0;
+            margin-top: 40px;
+        }
+
+        /* Responsive Breakpoint */
+        @media (max-width: 768px) {
+            .navbar {
+                flex-direction: column;
+                gap: 15px;
+            }
+            .nav-links {
+                padding: 0;
+            }
+            .nav-links li {
+                margin: 0 10px;
+            }
+            .hero-content h2 {
+                font-size: 30px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                <h1>Kelompok<span>Terpadu</span></h1>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#beranda">Beranda</a></li>
+                <li><a href="#fitur">Layanan</a></li>
+                <li><a href="#tentang">Tentang Kami</a></li>
+                <li><a href="#kontak">Kontak</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="beranda" class="hero">
+        <div class="hero-content">
+            <h2>Masa Depan Cerah Dimulai Dari Sini</h2>
+            <p>Akses pendidikan berkualitas tinggi kapan saja dan di mana saja. Kembangkan potensi dirimu bersama mentor profesional.</p>
+            <a href="#fitur" class="btn">Mulai Belajar</a>
+        </div>
+    </section>
+
+    <section id="fitur" class="services">
+        <h2>Layanan Unggulan Kami</h2>
+        <div class="card-container">
+            <div class="card">
+                <div style="font-size: 40px; margin-bottom: 10px;">📚</div>
+                <h3>Materi Terlengkap</h3>
+                <p>Akses ribuan materi pelajaran mulai dari tingkat dasar hingga profesional yang disusun secara sistematis.</p>
+            </div>
+            <div class="card">
+                <div style="font-size: 40px; margin-bottom: 10px;">👨‍🏫</div>
+                <h3>Pengajar Ahli</h3>
+                <p>Belajar langsung dari guru dan praktisi berpengalaman yang siap membimbingmu hingga paham.</p>
+            </div>
+            <div class="card">
+                <div style="font-size: 40px; margin-bottom: 10px;">⏱️</div>
+                <h3>Waktu Fleksibel</h3>
+                <p>Atur jadwal belajarmu sendiri secara online tanpa mengganggu aktivitas harianmu lainnya.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="tentang" class="about">
+        <div class="about-container">
+            <div class="about-text">
+                <h2>Membangun Generasi Emas Melalui Teknologi</h2>
+                <p>Kelompok Terpadu berkomitmen untuk menyediakan platform pembelajaran online yang inklusif dan mudah diakses oleh seluruh kalangan. Kami percaya bahwa pendidikan adalah hak dasar, dan teknologi adalah jembatan terbaik untuk menyebarkannya.</p>
+                <br>
+                <p>Dengan kurikulum yang selalu diperbarui sesuai perkembangan zaman, kami memastikan setiap siswa mendapatkan kompetensi yang dibutuhkan di dunia nyata.</p>
+            </div>
+            <div class="about-image">
+                <img src="iya.jpeg">
+            </div>
+        </div>
+    </section>
+<section id="kontak" class="contact">
+    <div class="contact-container">
+
+        <h2>Hubungi Kami</h2>
+        <p>
+            Punya pertanyaan atau ingin bergabung bersama KelompokTerpadu?
+            Silakan hubungi kami melalui kontak berikut.
+        </p>
+
+        <div class="contact-box">
+
+            <div class="contact-card">
+                <h3>📧 Email</h3>
+                <p>info@amikbukittinggikelompokterpadu.com</p>
+            </div>
+
+            <div class="contact-card">
+                <h3>📱 WhatsApp</h3>
+                <p>+62 812-3456-7890</p>
+            </div>
+
+            <div class="contact-card">
+                <h3>📍 Alamat</h3>
+                <p>Indonesia</p>
+            </div>
+
+        </div>
+
+        <a href="mailto:amikbukittinggilompokterpadu.com" class="btn">
+            Kirim Pesan
+        </a>
+
+    </div>
+</section>
+
+
+    <footer>
+        <p>&copy; 2026 EduPintar. Hak Cipta Dilindungi Undang-Undang.</p>
+    </footer>
+
+</body>
+</html>
